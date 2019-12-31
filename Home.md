@@ -26,9 +26,9 @@
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-*user_id references user
-*group_id references group that photo is in, photo can be in multiple groups, but only once per group
-*album_id photos can be in albums
+* user_id references user
+* group_id references group that photo is in, photo can be in multiple groups, but only once per group
+* album_id photos can be in albums
 
 ------
 ### `faves`
@@ -40,9 +40,9 @@
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-*user_id references user that faved a photo
-*photo_id references photo that user faved
-*faves table joins users and photos through faves
+* user_id references user that faved a photo
+* photo_id references photo that user faved
+* faves table joins users and photos through faves
 
 ------
 ### `albums`
@@ -54,8 +54,8 @@
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-*photostreams are similar to albums but filtered public/private
-*user can create albums and albums have photos in them
+* photostreams are similar to albums but filtered public/private
+* user can create albums and albums have photos in them
 
 ------
 ### `galleries`
@@ -67,9 +67,9 @@
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-*galleries contain photos/videos that the user "likes" from other users
-*user_id references user who gallery belongs to
-*photo_id references photos in gallery
+* galleries contain photos/videos that the user "likes" from other users
+* user_id references user who gallery belongs to
+* photo_id references photos in gallery
 
 ------
 ### `groups`
@@ -81,8 +81,8 @@
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-*users can join groups and add photos?
-*groups have photo pools, probably selected by users?
+* users can join groups and add photos?
+* groups have photo pools, probably selected by users?
 
 ------
 ### `people`
@@ -95,6 +95,6 @@
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-*user_id references the current user
-*following_id references users that the current user is following
-*followed_id references users that follow the current user
+* user_id references the current user
+* following_id references users that the current user is following
+* followed_id references users that follow the current user
