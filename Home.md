@@ -21,8 +21,8 @@
 --- | --- | ---
 `id` | integer | not null, primary key
 `user_id` | index| not null, unique, foreign key
-`group_id` | index| not null, unique, foreign key
-`album_id` | index| not null, unique, foreign key
+`group_id` | index| not null, foreign key
+`album_id` | index| not null, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
@@ -35,8 +35,8 @@
 **Column Name** | **Data Type** | **Details**
 --- | --- | ---
 `id` | integer | not null, primary key
-`user_id` | index| not null, unique, foreign key
-`photo_id` | index| not null, unique, foreign key
+`user_id` | index| not null, foreign key
+`photo_id` | index| not null, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
@@ -50,7 +50,7 @@
 --- | --- | ---
 `id` | integer | not null, primary key
 `user_id` | index| not null, unique, foreign key
-`photo_id` | index| not null, unique, foreign key
+`photo_id` | index| not null, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
@@ -63,7 +63,7 @@
 --- | --- | ---
 `id` | integer | not null, primary key
 `user_id` | index| not null, unique, foreign key
-`photo_id` | index| not null, unique, foreign key
+`photo_id` | index| not null, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
@@ -77,7 +77,7 @@
 --- | --- | ---
 `id` | integer | not null, primary key
 `user_id` | index| not null, unique, foreign key
-`photo_id` | index| not null, unique, foreign key
+`photo_id` | index| not null, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
