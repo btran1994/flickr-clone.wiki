@@ -76,7 +76,7 @@
 
 ------
 
-##Joins Tables
+**Joins Tables**
 ------
 ### `faves`
 **Column Name** | **Data Type** | **Details**
