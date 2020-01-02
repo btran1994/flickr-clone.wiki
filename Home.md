@@ -23,6 +23,9 @@
 `user_id` | index| not null, unique, foreign key
 `group_id` | index| not null, foreign key
 `album_id` | index| not null, foreign key
+`title` | string| not null
+`description` | string| not null
+`date_taken` | datetime | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
@@ -31,26 +34,13 @@
 * album_id photos can be in albums
 
 ------
-### `faves`
-**Column Name** | **Data Type** | **Details**
---- | --- | ---
-`id` | integer | not null, primary key
-`user_id` | index| not null, foreign key
-`photo_id` | index| not null, foreign key
-`created_at` | datetime | not null
-`updated_at` | datetime | not null
-
-* user_id references user that faved a photo
-* photo_id references photo that user faved
-* faves table joins users and photos through faves
-
-------
 ### `albums`
 **Column Name** | **Data Type** | **Details**
 --- | --- | ---
 `id` | integer | not null, primary key
 `user_id` | index| not null, unique, foreign key
-`photo_id` | index| not null, foreign key
+`album_name` | string| not null
+`description` | string| not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
@@ -85,6 +75,23 @@
 * groups have photo pools, probably selected by users?
 
 ------
+
+##Joins Tables
+------
+### `faves`
+**Column Name** | **Data Type** | **Details**
+--- | --- | ---
+`id` | integer | not null, primary key
+`user_id` | index| not null, foreign key
+`photo_id` | index| not null, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+* user_id references user that faved a photo
+* photo_id references photo that user faved
+* faves table joins users and photos through faves
+
+-------
 ### `people`
 **Column Name** | **Data Type** | **Details**
 --- | --- | ---
