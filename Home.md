@@ -68,6 +68,8 @@
 `id` | integer | not null, primary key
 `user_id` | index| not null, unique, foreign key
 `photo_id` | index| not null, foreign key
+`group_name` | string| not null
+`description` | string| not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
