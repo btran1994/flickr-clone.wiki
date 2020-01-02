@@ -107,3 +107,14 @@
 * user_id references the current user
 * following_id references users that the current user is following
 * followed_id references users that follow the current user
+
+------
+### `comments`
+**Column Name** | **Data Type** | **Details**
+--- | --- | ---
+`id` | integer | not null, primary key
+`comment` | string| not null
+`user_id` | index| not null, foreign key
+`photo_id` | index| not null, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
