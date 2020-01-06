@@ -23,3 +23,11 @@
 `PATCH /api/photos/:id` | update/edit photo
 `DELETE /api/photos/:id` | delete a photo
 `GET /api/users/:user_id/photos` | show photos for a given user
+
+------
+### `comments`
+**Route** | **Description** 
+--- | --- 
+`POST /api/photos/:photo_id/comments` | create comment
+`PATCH /api/comments/:id` | edit comment
+`DELETE /api/comments/:id` | delete comment
