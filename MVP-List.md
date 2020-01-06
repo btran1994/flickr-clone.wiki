@@ -10,3 +10,5 @@ will format later
 4. albums/groups
 
 5. faves
+
+6. tags
