@@ -75,6 +75,7 @@
 
 * users can join groups and add photos?
 * groups have photo pools, probably selected by users?
+* 2 joins tables, users groups, photos groups
 
 ------
 
