@@ -3,7 +3,7 @@
 ### `users`
 **Route** | **Description** 
 --- | --- 
-`GET /api/users` | show users photos
+`GET /api/users/:id` | show users profile
 `POST /api/users` | sign up/create new user
 
 ------
