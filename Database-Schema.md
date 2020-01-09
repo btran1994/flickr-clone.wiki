@@ -5,14 +5,12 @@
 --- | --- | ---
 `id` | integer | not null, primary key
 `username` | string | not null, unique
-`email` | string | not null, unique
 `password_digest` | string | not null
 `session_token` | string | not null, unique
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
 * index on `username`, unique: true
-* index on `email`, unique: true
 * index on `session_token`, unique: true
 
 ------
@@ -21,8 +19,8 @@
 --- | --- | ---
 `id` | integer | not null, primary key
 `user_id` | index| not null, unique, foreign key
-`group_id` | index| not null, foreign key
-`album_id` | index| not null, foreign key
+`group_id` | index| foreign key
+`album_id` | index| foreign key
 `title` | string| not null
 `description` | string| not null
 `date_taken` | datetime | not null
