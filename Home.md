@@ -1,6 +1,6 @@
 Welcome to the flickr-clone wiki!
 
-#project proposal
+[Live Demo ](https://stuttr.herokuapp.com/#/)
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
